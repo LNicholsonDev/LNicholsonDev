@@ -58,7 +58,6 @@ My work combines software development and computational analysis with domain exp
 
 | Project | Description | Tools |
 |---|---|---|
-
 | [**Responsible AI & Applied Data Analytics**](https://github.com/LNicholsonDev/Responsible-AI-Analytics) | Technical case studies exploring algorithmic fairness, bias assessment, statistical analysis, and responsible machine learning |  Python · Jupyter · Data Analytics |
 | [**Predictive ML Models - Healthcare, Business, Finance & Agriculture**](https://github.com/LNicholsonDev/Machine-Learning-Models) | Six models across logistic regression, decision trees, naive bayes, and neural networks. Predicts heart disease, diabetes likelihood, loan repayment, customer churn, and crop yield from real-world datasets | Scikit-learn · TensorFlow · Python |
 | [**Lōʻihi 16S rRNA Microbiome Analysis**](https://github.com/LNicholsonDev/Loihi-16S-rRNA-Gene-Sequencing-Project) | 16S amplicon sequencing analysis of Lōʻihi seamount microbial communities, including sequence QC, SILVA alignment, chimera removal, 97% OTU clustering, taxonomic profiling, and rarefaction analysis | mothur · 16S rRNA · Bioinformatics · Microbial Ecology |
